@@ -6,11 +6,11 @@ Tema: perbankan dan dompet digital. Analisis memakai regresi linear berganda di 
 
 ## Anggota kelompok
 
-| [Mutiara kyala tri ahmadi] | [3337260164] |
+| [Mutiara kyala tri ahmadi] | [3337260] |
 | [Laila Fitriani] | [3337260160] |
-| [Rachel Aulia Ramadhani ] | [3337260167] |
-| [Najwa sevtia] | [3337260150] |
-| [Shereen Ayu Titis fadila] | [3337260162] |
+| [Rachel Aulia Ramadhani ] | [3337260] |
+| [Najwa sevtia] | [3337260] |
+| [Shereen Ayu Titis fadila] | [3337260] |
 
 ## Pertanyaan penelitian
 
